@@ -2,8 +2,9 @@
 
 Reference implementation of the stacking methodology described in
 
-> R. Özdemir, M. Taşyürek, V. Aslantaş. *Leveraging an Explainable Stacking Ensemble Model for Near-Real-Time
-> Decision Support in Same-Day Delivery Shipments.* Manuscript under review.
+> R. Özdemir, M. Taşyürek, V. Aslantaş. *Leveraging an explainable stacking ensemble model for near-real-time
+> decision support in same-day delivery shipments.* The Journal of Supercomputing 82, 861 (2026).
+> [https://doi.org/10.1007/s11227-026-09005-3](https://doi.org/10.1007/s11227-026-09005-3)
 
 The repository reproduces every analysis of the article on the public
 [NYC Taxi Trip Duration](https://www.kaggle.com/competitions/nyc-taxi-trip-duration) dataset. The proprietary
@@ -399,7 +400,21 @@ synthetic grouped, stratified table with the generic adapter.
 
 ## Citation
 
-See `CITATION.cff`.
+If you use this code, please cite the article (GitHub's "Cite this repository" button reads `CITATION.cff`):
+
+```bibtex
+@article{ozdemir2026leveraging,
+  title     = {Leveraging an explainable stacking ensemble model for near-real-time decision support in same-day delivery shipments},
+  author    = {{\"O}zdemir, Resul and Ta{\c{s}}y{\"u}rek, Murat and Aslanta{\c{s}}, Veysel},
+  journal   = {The Journal of Supercomputing},
+  volume    = {82},
+  number    = {18},
+  pages     = {861},
+  year      = {2026},
+  publisher = {Springer},
+  doi       = {10.1007/s11227-026-09005-3}
+}
+```
 
 ## License
 
