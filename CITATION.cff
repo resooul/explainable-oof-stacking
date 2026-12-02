@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the accompanying article."
+message: "If you use this software, please cite the article below."
 title: "Explainable Out-of-Fold Stacking with Nested Temporal Validation"
 version: 1.4.2
 license: MIT
@@ -23,4 +23,14 @@ preferred-citation:
       given-names: Murat
     - family-names: Aslantaş
       given-names: Veysel
-  status: submitted
+  journal: "The Journal of Supercomputing"
+  volume: 82
+  issue: 18
+  number: 861
+  year: 2026
+  month: 12
+  date-published: 2026-12-01
+  publisher:
+    name: "Springer Nature"
+  doi: "10.1007/s11227-026-09005-3"
+  url: "https://doi.org/10.1007/s11227-026-09005-3"
