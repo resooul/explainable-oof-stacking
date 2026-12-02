@@ -21,6 +21,10 @@ gam = ["interpret-core>=0.5"]
 all = ["stackxai[deep,gam]"]
 dev = ["pytest>=7"]
 
+[project.urls]
+Repository = "https://github.com/resooul/explainable-oof-stacking"
+Paper = "https://doi.org/10.1007/s11227-026-09005-3"
+
 [project.scripts]
 stackxai = "stackxai.__main__:main"
 
